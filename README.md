@@ -1,39 +1,40 @@
 # Controle de reservatório de água com PIC18F4550
 
-Projeto final da disciplina GCET1029 - Sistemas Microcontrolados (UFRB). O protótipo didático usa um potenciômetro como sensor de nível e representa a bomba por um relé. O firmware foi escrito em C para o PIC18F4550; a validação em simulador e na placa física ainda deve ser registrada nas próximas etapas.
+Projeto final da disciplina GCET1029 - Sistemas Microcontrolados (UFRB). O protótipo usa um potenciômetro para simular o nível, um relé como comando da bomba e LEDs, buzzer e serial para informar o estado.
 
 ## Estrutura
 
 ```text
 docs/
-  E1_Proposta_Atualizada.md       Proposta E1 revisada conforme o firmware v2
-  referencias/                   PDFs originais recebidos
+  E1_Proposta_Atualizada.md       proposta revista após simulação e placa
+  referencias/                   PDFs de entrada e versão anterior da apresentação
 firmware/
-  v1/                            Versão anterior do código e HEX
-    projeto_xc8_original/        Projeto e artefatos originais preservados
-  v2/                            Versão de referência atual do código e HEX
-    projeto_xc8_original/        Projeto e artefatos originais preservados
+  v1/ e v2/                       fontes/HEX anteriores, preservados
+  multiplataforma/
+    reservatorio.X/               projeto MPLAB X, fonte e HEX recebidos
+    historico/                    fonte de teste a 20 MHz e build/dist anteriores
+evidencias/
+  simulacao/                      reservar para vídeo/capturas do PICSimLab
+  acepic/                         reservar para vídeo/capturas da placa
+output/pdf/
+  Apresentacao_Final.pdf          apresentação final atualizada
+tools/
+  build_presentation.py           fonte para regenerar o PDF
 ```
 
-## Versão de referência
+## Firmware atual
 
-Use `firmware/v2/reservatorio.c` como versão atual para leitura e continuidade. Essa versão configura o buzzer em PWM pelo CCP2/RC1 e mantém os três padrões de alarme. `firmware/v1/` foi preservada para comparação histórica. As subpastas `projeto_xc8_original/` guardam uma cópia completa de cada diretório original, incluindo configuração do editor e artefatos gerados; use os arquivos no nível superior de cada versão como referência de leitura.
+O fonte principal está em [main.c](firmware/multiplataforma/reservatorio.X/main.c). Ele seleciona o mapeamento da PICGenios ou da ACEPIC por `BOARD_ACEPIC`. A frequência real da ACEPIC é 8 MHz; a edição para 20 MHz foi apenas teste e foi preservada em `firmware/multiplataforma/historico/main_20MHz_teste.c`.
 
-## Resumo do firmware v2
+O perfil ACEPIC usa relé em RA3, RS do LCD em RE0 e deixa o LCD desativado (`USE_LCD=0`), com estado enviado pela serial. O perfil PICGenios usa o relé em RC0 e RS do LCD em RE2. Os arquivos HEX recebidos estão em `firmware/multiplataforma/reservatorio.X/hex_validados/`.
 
-- PIC18F4550, XC8, frequência configurada no código em 8 MHz.
-- Potenciômetro em RA0/AN0, ADC de 10 bits; média de quatro leituras, conversão para 0–100% e 0–200 cm.
-- Relé da bomba em RC0; LED da bomba em RB4 e LED de alarme em RB5.
-- Botões S1/S2/S3 em RB0/INT0, RB1/INT1 e RB2/INT2; debounce por Timer0.
-- LCD 16×2 em RD0–RD7, EN em RE1 e RS em RE2.
-- Timer0 gera tick nominal de 10 ms; amostragem/controle a cada 100 ms e LCD a cada 200 ms.
-- USART transmite registros a 9600 bps, nominalmente a cada segundo.
-- Bomba em AUTO liga em nível ≤25% e desliga em ≥85%; intertravamento desliga em ≥95%.
-- Alarmes: crítico ≤10%, transbordamento ≥95% e falha detectada após 5 s com subida inferior a 2 pontos percentuais.
-- CCP2/Timer2 produz padrões sonoros distintos para crítico, transbordamento e falha. S3 reconhece/silencia alarmes e libera a falha travada.
+## Estado dos testes
 
-## Observações para continuidade
+- **PICSimLab:** a apresentação registra como aprovados os testes de limiar da bomba, alarmes, falha, S3 e troca de modo; as capturas mostram o LCD em 34% e 99%.
+- **ACEPIC PRO V3:** há registro de execução e telemetria serial pelo FT232/AN1310ui. O LCD físico acende o backlight, mas não mostra caracteres. O material também registra texto serial truncado e não demonstra o uso de S2/S3 na placa.
+- **Clock e HEX:** o `main.c` foi corrigido para 8 MHz conforme a informação confirmada. Os HEX e artefatos de build recebidos não foram recompilados após essa correção. `reservatorio_acepic.hex` e `teste_bancada.hex` são binariamente idênticos; confirme a origem de cada HEX e gere builds reproduzíveis antes de nova gravação.
+- **Relatório:** os resultados de medição e comparação entre simulação e placa devem entrar no relatório técnico final.
 
-O documento E1 distingue requisitos propostos do comportamento que o código realmente implementa. Antes de levar o firmware à placa, devem ser confirmados o oscilador, a pinagem, a polaridade dos botões e o roteamento do CCP2 no hardware. Ainda não há neste repositório registro de compilação XC8, execução E2 no PICSimLab ou validação E3 na ACEPIC PRO V3; os arquivos HEX existentes foram preservados, mas sua correspondência com o código-fonte deve ser confirmada.
+## Documentos e evidências
 
-Consulte [a proposta E1 atualizada](docs/E1_Proposta_Atualizada.md) e os [documentos originais](docs/referencias/).
+Consulte a [proposta E1 atualizada](docs/E1_Proposta_Atualizada.md) e a [apresentação final](output/pdf/Apresentacao_Final.pdf). O script `tools/build_presentation.py` regenera o PDF a partir da apresentação anterior e das capturas preservadas. Os materiais PDF de entrada estão em `docs/referencias/`. Coloque vídeos e capturas adicionais nas pastas `evidencias/simulacao/` e `evidencias/acepic/`.

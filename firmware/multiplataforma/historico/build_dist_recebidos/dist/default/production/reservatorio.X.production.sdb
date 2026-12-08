@@ -1,0 +1,618 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F4550 ]
+[d frameptr 4065 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\__lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+[v ___aldiv __aldiv `(l  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\almod.c
+[v ___almod __almod `(l  1 e 4 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aodiv.c
+[v ___aodiv __aodiv `(o  1 e 8 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aomod.c
+[v ___aomod __aomod `(o  1 e 8 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\atdiv.c
+[v ___atdiv __atdiv `(m  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\atmod.c
+[v ___atmod __atmod `(m  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"62 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"86 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\llmod.c
+[v ___llmod __llmod `(ul  1 e 4 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lodiv.c
+[v ___lodiv __lodiv `(uo  1 e 8 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lomod.c
+[v ___lomod __lomod `(uo  1 e 8 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ltdiv.c
+[v ___ltdiv __ltdiv `(um  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ltmod.c
+[v ___ltmod __ltmod `(um  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul24.c
+[v ___tmul __tmul `(um  1 e 3 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"125 C:\Users\Linco\Desktop\reservatorio.X\main.c
+[v _isr isr `IIH(v  1 e 1 0 ]
+"163
+[v _fmt3 fmt3 `(v  1 s 1 fmt3 ]
+"245
+[v _adc_read_once adc_read_once `(us  1 s 2 adc_read_once ]
+"253
+[v _sample_level sample_level `(v  1 s 1 sample_level ]
+"264
+[v _uart_putc uart_putc `(v  1 s 1 uart_putc ]
+"265
+[v _uart_puts uart_puts `(v  1 s 1 uart_puts ]
+"266
+[v _uart_num3 uart_num3 `(v  1 s 1 uart_num3 ]
+"271
+[v _uart_alarmes uart_alarmes `(v  1 s 1 uart_alarmes ]
+"279
+[v _uart_log uart_log `(v  1 s 1 uart_log ]
+"292
+[v _ev_texto ev_texto `(v  1 s 1 ev_texto ]
+"296
+[v _ev_bomba ev_bomba `(v  1 s 1 ev_bomba ]
+"301
+[v _ev_alarmes ev_alarmes `(v  1 s 1 ev_alarmes ]
+"313
+[v _set_pump set_pump `(v  1 s 1 set_pump ]
+"326
+[v _control_step control_step `(v  1 s 1 control_step ]
+"376
+[v _take take `(a  1 s 1 take ]
+"386
+[v _handle_buttons handle_buttons `(v  1 s 1 handle_buttons ]
+"407
+[v _hw_init hw_init `(v  1 s 1 hw_init ]
+"466
+[v _main main `(v  1 e 1 0 ]
+"2451 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\pic\include\proc/pic18f4550.h
+[v _PORTB PORTB `VEuc  1 e 1 @3969 ]
+"2971
+[v _LATA LATA `VEuc  1 e 1 @3977 ]
+[s S226 . 1 `uc 1 LATA0 1 0 :1:0 
+`uc 1 LATA1 1 0 :1:1 
+`uc 1 LATA2 1 0 :1:2 
+`uc 1 LATA3 1 0 :1:3 
+`uc 1 LATA4 1 0 :1:4 
+`uc 1 LATA5 1 0 :1:5 
+`uc 1 LATA6 1 0 :1:6 
+]
+"2996
+[s S234 . 1 `uc 1 LA0 1 0 :1:0 
+`uc 1 LA1 1 0 :1:1 
+`uc 1 LA2 1 0 :1:2 
+`uc 1 LA3 1 0 :1:3 
+`uc 1 LA4 1 0 :1:4 
+`uc 1 LA5 1 0 :1:5 
+`uc 1 LA6 1 0 :1:6 
+]
+[u S242 . 1 `S226 1 . 1 0 `S234 1 . 1 0 ]
+[v _LATAbits LATAbits `VES242  1 e 1 @3977 ]
+"3071
+[v _LATB LATB `VEuc  1 e 1 @3978 ]
+[s S262 . 1 `uc 1 LATB0 1 0 :1:0 
+`uc 1 LATB1 1 0 :1:1 
+`uc 1 LATB2 1 0 :1:2 
+`uc 1 LATB3 1 0 :1:3 
+`uc 1 LATB4 1 0 :1:4 
+`uc 1 LATB5 1 0 :1:5 
+`uc 1 LATB6 1 0 :1:6 
+`uc 1 LATB7 1 0 :1:7 
+]
+"3098
+[s S271 . 1 `uc 1 LB0 1 0 :1:0 
+`uc 1 LB1 1 0 :1:1 
+`uc 1 LB2 1 0 :1:2 
+`uc 1 LB3 1 0 :1:3 
+`uc 1 LB4 1 0 :1:4 
+`uc 1 LB5 1 0 :1:5 
+`uc 1 LB6 1 0 :1:6 
+`uc 1 LB7 1 0 :1:7 
+]
+[u S280 . 1 `S262 1 . 1 0 `S271 1 . 1 0 ]
+[v _LATBbits LATBbits `VES280  1 e 1 @3978 ]
+"3183
+[v _LATC LATC `VEuc  1 e 1 @3979 ]
+[s S302 . 1 `uc 1 LATC0 1 0 :1:0 
+`uc 1 LATC1 1 0 :1:1 
+`uc 1 LATC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 LATC6 1 0 :1:6 
+`uc 1 LATC7 1 0 :1:7 
+]
+"3206
+[s S309 . 1 `uc 1 LC0 1 0 :1:0 
+`uc 1 LC1 1 0 :1:1 
+`uc 1 LC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 LC6 1 0 :1:6 
+`uc 1 LC7 1 0 :1:7 
+]
+[u S316 . 1 `S302 1 . 1 0 `S309 1 . 1 0 ]
+[v _LATCbits LATCbits `VES316  1 e 1 @3979 ]
+"3261
+[v _LATD LATD `VEuc  1 e 1 @3980 ]
+"3373
+[v _LATE LATE `VEuc  1 e 1 @3981 ]
+"3425
+[v _TRISA TRISA `VEuc  1 e 1 @3986 ]
+"3623
+[v _TRISB TRISB `VEuc  1 e 1 @3987 ]
+"3845
+[v _TRISC TRISC `VEuc  1 e 1 @3988 ]
+"3999
+[v _TRISD TRISD `VEuc  1 e 1 @3989 ]
+"4221
+[v _TRISE TRISE `VEuc  1 e 1 @3990 ]
+[s S191 . 1 `uc 1 TMR1IF 1 0 :1:0 
+`uc 1 TMR2IF 1 0 :1:1 
+`uc 1 CCP1IF 1 0 :1:2 
+`uc 1 SSPIF 1 0 :1:3 
+`uc 1 TXIF 1 0 :1:4 
+`uc 1 RCIF 1 0 :1:5 
+`uc 1 ADIF 1 0 :1:6 
+`uc 1 SPPIF 1 0 :1:7 
+]
+"4490
+[s S200 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 TX1IF 1 0 :1:4 
+`uc 1 RC1IF 1 0 :1:5 
+`uc 1 . 1 0 :1:6 
+`uc 1 PSPIF 1 0 :1:7 
+]
+[u S206 . 1 `S191 1 . 1 0 `S200 1 . 1 0 ]
+[v _PIR1bits PIR1bits `VES206  1 e 1 @3998 ]
+"4934
+[v _RCSTA RCSTA `VEuc  1 e 1 @4011 ]
+"5144
+[v _TXSTA TXSTA `VEuc  1 e 1 @4012 ]
+"5400
+[v _TXREG TXREG `VEuc  1 e 1 @4013 ]
+"5424
+[v _SPBRG SPBRG `VEuc  1 e 1 @4015 ]
+"5436
+[v _SPBRGH SPBRGH `VEuc  1 e 1 @4016 ]
+"5585
+[v _CMCON CMCON `VEuc  1 e 1 @4020 ]
+"6060
+[v _BAUDCON BAUDCON `VEuc  1 e 1 @4024 ]
+"6508
+[v _ADCON2 ADCON2 `VEuc  1 e 1 @4032 ]
+"6579
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @4033 ]
+"6664
+[v _ADCON0 ADCON0 `VEuc  1 e 1 @4034 ]
+[s S121 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 GO_NOT_DONE 1 0 :1:1 
+]
+"6708
+[s S124 . 1 `uc 1 ADON 1 0 :1:0 
+`uc 1 GO_nDONE 1 0 :1:1 
+`uc 1 CHS 1 0 :4:2 
+]
+[s S128 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 GO_DONE 1 0 :1:1 
+`uc 1 CHS0 1 0 :1:2 
+`uc 1 CHS1 1 0 :1:3 
+`uc 1 CHS2 1 0 :1:4 
+`uc 1 CHS3 1 0 :1:5 
+]
+[s S135 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 DONE 1 0 :1:1 
+]
+[s S138 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 GO 1 0 :1:1 
+]
+[s S141 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 NOT_DONE 1 0 :1:1 
+]
+[s S144 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 nDONE 1 0 :1:1 
+]
+[s S147 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 GODONE 1 0 :1:1 
+]
+[u S150 . 1 `S121 1 . 1 0 `S124 1 . 1 0 `S128 1 . 1 0 `S135 1 . 1 0 `S138 1 . 1 0 `S141 1 . 1 0 `S144 1 . 1 0 `S147 1 . 1 0 ]
+[v _ADCON0bits ADCON0bits `VES150  1 e 1 @4034 ]
+"6790
+[v _ADRESL ADRESL `VEuc  1 e 1 @4035 ]
+"6797
+[v _ADRESH ADRESH `VEuc  1 e 1 @4036 ]
+[s S420 . 1 `uc 1 NOT_BOR 1 0 :1:0 
+]
+"7586
+[s S422 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 NOT_POR 1 0 :1:1 
+]
+[s S425 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 NOT_PD 1 0 :1:2 
+]
+[s S428 . 1 `uc 1 . 1 0 :3:0 
+`uc 1 NOT_TO 1 0 :1:3 
+]
+[s S431 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 NOT_RI 1 0 :1:4 
+]
+[s S434 . 1 `uc 1 nBOR 1 0 :1:0 
+`uc 1 nPOR 1 0 :1:1 
+`uc 1 nPD 1 0 :1:2 
+`uc 1 nTO 1 0 :1:3 
+`uc 1 nRI 1 0 :1:4 
+`uc 1 . 1 0 :1:5 
+`uc 1 SBOREN 1 0 :1:6 
+`uc 1 IPEN 1 0 :1:7 
+]
+[s S443 . 1 `uc 1 . 1 0 :7:0 
+`uc 1 NOT_IPEN 1 0 :1:7 
+]
+[s S446 . 1 `uc 1 BOR 1 0 :1:0 
+`uc 1 POR 1 0 :1:1 
+`uc 1 PD 1 0 :1:2 
+`uc 1 TO 1 0 :1:3 
+`uc 1 RI 1 0 :1:4 
+`uc 1 . 1 0 :2:5 
+`uc 1 nIPEN 1 0 :1:7 
+]
+[u S454 . 1 `S420 1 . 1 0 `S422 1 . 1 0 `S425 1 . 1 0 `S428 1 . 1 0 `S431 1 . 1 0 `S434 1 . 1 0 `S443 1 . 1 0 `S446 1 . 1 0 ]
+[v _RCONbits RCONbits `VES454  1 e 1 @4048 ]
+"8067
+[v _T0CON T0CON `VEuc  1 e 1 @4053 ]
+[s S389 . 1 `uc 1 T0PS 1 0 :3:0 
+`uc 1 PSA 1 0 :1:3 
+`uc 1 T0SE 1 0 :1:4 
+`uc 1 T0CS 1 0 :1:5 
+`uc 1 T08BIT 1 0 :1:6 
+`uc 1 TMR0ON 1 0 :1:7 
+]
+"8087
+[s S396 . 1 `uc 1 T0PS0 1 0 :1:0 
+`uc 1 T0PS1 1 0 :1:1 
+`uc 1 T0PS2 1 0 :1:2 
+]
+[u S400 . 1 `S389 1 . 1 0 `S396 1 . 1 0 ]
+[v _T0CONbits T0CONbits `VES400  1 e 1 @4053 ]
+"8144
+[v _TMR0L TMR0L `VEuc  1 e 1 @4054 ]
+"8151
+[v _TMR0H TMR0H `VEuc  1 e 1 @4055 ]
+[s S75 . 1 `uc 1 INT1IF 1 0 :1:0 
+`uc 1 INT2IF 1 0 :1:1 
+`uc 1 . 1 0 :1:2 
+`uc 1 INT1IE 1 0 :1:3 
+`uc 1 INT2IE 1 0 :1:4 
+`uc 1 . 1 0 :1:5 
+`uc 1 INT1IP 1 0 :1:6 
+`uc 1 INT2IP 1 0 :1:7 
+]
+"8438
+[s S84 . 1 `uc 1 INT1F 1 0 :1:0 
+`uc 1 INT2F 1 0 :1:1 
+`uc 1 . 1 0 :1:2 
+`uc 1 INT1E 1 0 :1:3 
+`uc 1 INT2E 1 0 :1:4 
+`uc 1 . 1 0 :1:5 
+`uc 1 INT1P 1 0 :1:6 
+`uc 1 INT2P 1 0 :1:7 
+]
+[u S93 . 1 `S75 1 . 1 0 `S84 1 . 1 0 ]
+[v _INTCON3bits INTCON3bits `VES93  1 e 1 @4080 ]
+[s S349 . 1 `uc 1 . 1 0 :7:0 
+`uc 1 NOT_RBPU 1 0 :1:7 
+]
+"8530
+[s S352 . 1 `uc 1 RBIP 1 0 :1:0 
+`uc 1 . 1 0 :1:1 
+`uc 1 TMR0IP 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 INTEDG2 1 0 :1:4 
+`uc 1 INTEDG1 1 0 :1:5 
+`uc 1 INTEDG0 1 0 :1:6 
+`uc 1 nRBPU 1 0 :1:7 
+]
+[s S361 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 T0IP 1 0 :1:2 
+`uc 1 . 1 0 :4:3 
+`uc 1 RBPU 1 0 :1:7 
+]
+[u S366 . 1 `S349 1 . 1 0 `S352 1 . 1 0 `S361 1 . 1 0 ]
+[v _INTCON2bits INTCON2bits `VES366  1 e 1 @4081 ]
+[s S24 . 1 `uc 1 RBIF 1 0 :1:0 
+`uc 1 INT0IF 1 0 :1:1 
+`uc 1 TMR0IF 1 0 :1:2 
+`uc 1 RBIE 1 0 :1:3 
+`uc 1 INT0IE 1 0 :1:4 
+`uc 1 TMR0IE 1 0 :1:5 
+`uc 1 PEIE_GIEL 1 0 :1:6 
+`uc 1 GIE_GIEH 1 0 :1:7 
+]
+"8612
+[s S33 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 INT0F 1 0 :1:1 
+`uc 1 T0IF 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 INT0E 1 0 :1:4 
+`uc 1 T0IE 1 0 :1:5 
+`uc 1 PEIE 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+[s S42 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 GIEL 1 0 :1:6 
+`uc 1 GIEH 1 0 :1:7 
+]
+[u S46 . 1 `S24 1 . 1 0 `S33 1 . 1 0 `S42 1 . 1 0 ]
+[v _INTCONbits INTCONbits `VES46  1 e 1 @4082 ]
+"106 C:\Users\Linco\Desktop\reservatorio.X\main.c
+[v _ticks ticks `VEuc  1 s 1 ticks ]
+"107
+[v _evt_mode evt_mode `VEuc  1 s 1 evt_mode ]
+"108
+[v _evt_pump evt_pump `VEuc  1 s 1 evt_pump ]
+"109
+[v _evt_ack evt_ack `VEuc  1 s 1 evt_ack ]
+"110
+[v _deb deb `VE[3]uc  1 s 3 deb ]
+"113
+[v _auto_mode auto_mode `a  1 s 1 auto_mode ]
+"114
+[v _pump_on pump_on `a  1 s 1 pump_on ]
+"115
+[v _fault fault `a  1 s 1 fault ]
+"116
+[v _alarms alarms `uc  1 s 1 alarms ]
+"117
+[v _ack_mask ack_mask `uc  1 s 1 ack_mask ]
+"118
+[v _level_pct level_pct `uc  1 s 1 level_pct ]
+"119
+[v _level_cm level_cm `us  1 s 2 level_cm ]
+"120
+[v _fault_ref fault_ref `uc  1 s 1 fault_ref ]
+"121
+[v _fault_cnt fault_cnt `uc  1 s 1 fault_cnt ]
+"122
+[v _phase phase `uc  1 s 1 phase ]
+"466
+[v _main main `(v  1 e 1 0 ]
+{
+"473
+[v main@t_log t_log `uc  1 a 1 33 ]
+"468
+[v main@t_amostra t_amostra `uc  1 a 1 32 ]
+"519
+} 0
+"279
+[v _uart_log uart_log `(v  1 s 1 uart_log ]
+{
+"284
+[v uart_log@i i `uc  1 a 1 27 ]
+"281
+[v uart_log@n n `uc  1 a 1 26 ]
+"290
+} 0
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+{
+"10
+[v ___awdiv@quotient quotient `i  1 a 2 6 ]
+"11
+[v ___awdiv@sign sign `uc  1 a 1 5 ]
+[v ___awdiv@counter counter `uc  1 a 1 4 ]
+"7
+[v ___awdiv@dividend dividend `i  1 p 2 0 ]
+[v ___awdiv@divisor divisor `i  1 p 2 2 ]
+"41
+} 0
+"253 C:\Users\Linco\Desktop\reservatorio.X\main.c
+[v _sample_level sample_level `(v  1 s 1 sample_level ]
+{
+"256
+[v sample_level@i i `uc  1 a 1 31 ]
+"257
+[v sample_level@adc adc `us  1 a 2 29 ]
+"255
+[v sample_level@sum sum `us  1 a 2 27 ]
+"260
+} 0
+"245
+[v _adc_read_once adc_read_once `(us  1 s 2 adc_read_once ]
+{
+"251
+} 0
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+{
+"17
+[v ___lmul@product product `ul  1 a 4 8 ]
+"15
+[v ___lmul@multiplier multiplier `ul  1 p 4 0 ]
+[v ___lmul@multiplicand multiplicand `ul  1 p 4 4 ]
+"129
+} 0
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\__lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+{
+"10
+[v ___lldiv@quotient quotient `ul  1 a 4 20 ]
+"11
+[v ___lldiv@counter counter `uc  1 a 1 24 ]
+"7
+[v ___lldiv@dividend dividend `ul  1 p 4 12 ]
+[v ___lldiv@divisor divisor `ul  1 p 4 16 ]
+"30
+} 0
+"407 C:\Users\Linco\Desktop\reservatorio.X\main.c
+[v _hw_init hw_init `(v  1 s 1 hw_init ]
+{
+"429
+[v hw_init@idle idle `uc  1 a 1 2 ]
+"463
+} 0
+"386
+[v _handle_buttons handle_buttons `(v  1 s 1 handle_buttons ]
+{
+"404
+} 0
+"376
+[v _take take `(a  1 s 1 take ]
+{
+"378
+[v take@v v `a  1 a 1 1 ]
+"376
+[v take@f f `*.30VEuc  1 p 1 0 ]
+"384
+} 0
+"292
+[v _ev_texto ev_texto `(v  1 s 1 ev_texto ]
+{
+[v ev_texto@t t `*.32Cuc  1 p 2 3 ]
+"295
+} 0
+"326
+[v _control_step control_step `(v  1 s 1 control_step ]
+{
+"328
+[v control_step@a a `uc  1 a 1 30 ]
+"366
+[v control_step@pend pend `uc  1 a 1 29 ]
+"368
+[v control_step@som som `a  1 a 1 28 ]
+"367
+[v control_step@ativo ativo `a  1 a 1 26 ]
+"374
+} 0
+"313
+[v _set_pump set_pump `(v  1 s 1 set_pump ]
+{
+[v set_pump@on on `a  1 p 1 wreg ]
+[v set_pump@on on `a  1 p 1 wreg ]
+"315
+[v set_pump@on on `a  1 p 1 24 ]
+"323
+} 1
+"296
+[v _ev_bomba ev_bomba `(v  1 s 1 ev_bomba ]
+{
+[v ev_bomba@on on `a  1 p 1 wreg ]
+[v ev_bomba@on on `a  1 p 1 wreg ]
+"298
+[v ev_bomba@on on `a  1 p 1 20 ]
+"300
+} 1
+"266
+[v _uart_num3 uart_num3 `(v  1 s 1 uart_num3 ]
+{
+"268
+[v uart_num3@b b `[3]uc  1 a 3 17 ]
+"266
+[v uart_num3@v v `us  1 p 2 15 ]
+"270
+} 0
+"163
+[v _fmt3 fmt3 `(v  1 s 1 fmt3 ]
+{
+[v fmt3@p p `*.30uc  1 p 1 12 ]
+[v fmt3@v v `us  1 p 2 13 ]
+"168
+} 0
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+{
+"10
+[v ___lwmod@counter counter `uc  1 a 1 11 ]
+"7
+[v ___lwmod@dividend dividend `ui  1 p 2 7 ]
+[v ___lwmod@divisor divisor `ui  1 p 2 9 ]
+"25
+} 0
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+{
+"10
+[v ___lwdiv@quotient quotient `ui  1 a 2 4 ]
+"11
+[v ___lwdiv@counter counter `uc  1 a 1 6 ]
+"7
+[v ___lwdiv@dividend dividend `ui  1 p 2 0 ]
+[v ___lwdiv@divisor divisor `ui  1 p 2 2 ]
+"30
+} 0
+"301 C:\Users\Linco\Desktop\reservatorio.X\main.c
+[v _ev_alarmes ev_alarmes `(v  1 s 1 ev_alarmes ]
+{
+[v ev_alarmes@a a `uc  1 p 1 wreg ]
+[v ev_alarmes@a a `uc  1 p 1 wreg ]
+"303
+[v ev_alarmes@a a `uc  1 p 1 4 ]
+"304
+} 1
+"271
+[v _uart_alarmes uart_alarmes `(v  1 s 1 uart_alarmes ]
+{
+[v uart_alarmes@a a `uc  1 p 1 wreg ]
+[v uart_alarmes@a a `uc  1 p 1 wreg ]
+"273
+[v uart_alarmes@a a `uc  1 p 1 3 ]
+"277
+} 1
+"265
+[v _uart_puts uart_puts `(v  1 s 1 uart_puts ]
+{
+[v uart_puts@s s `*.32Cuc  1 p 2 1 ]
+} 0
+"264
+[v _uart_putc uart_putc `(v  1 s 1 uart_putc ]
+{
+[v uart_putc@c c `uc  1 p 1 wreg ]
+[v uart_putc@c c `uc  1 p 1 wreg ]
+[v uart_putc@c c `uc  1 p 1 0 ]
+} 1
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+{
+"10
+[v ___awmod@sign sign `uc  1 a 1 5 ]
+[v ___awmod@counter counter `uc  1 a 1 4 ]
+"7
+[v ___awmod@dividend dividend `i  1 p 2 0 ]
+[v ___awmod@divisor divisor `i  1 p 2 2 ]
+"34
+} 0
+"125 C:\Users\Linco\Desktop\reservatorio.X\main.c
+[v _isr isr `IIH(v  1 e 1 0 ]
+{
+"160
+} 0
