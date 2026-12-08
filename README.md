@@ -14,12 +14,8 @@ firmware/
     reservatorio.X/               projeto MPLAB X, fonte e HEX recebidos
     historico/                    fonte de teste a 20 MHz e build/dist anteriores
 evidencias/
-  simulacao/                      reservar para vídeo/capturas do PICSimLab
+  simulacao/                      vídeo do PICSimLab
   acepic/                         reservar para vídeo/capturas da placa
-output/pdf/
-  Apresentacao_Final.pdf          apresentação final atualizada
-tools/
-  build_presentation.py           fonte para regenerar o PDF
 ```
 
 ## Firmware atual
@@ -37,4 +33,4 @@ O perfil ACEPIC usa relé em RA3, RS do LCD em RE0 e deixa o LCD desativado (`US
 
 ## Documentos e evidências
 
-Consulte a [proposta E1 atualizada](docs/E1_Proposta_Atualizada.md) e a [apresentação final](output/pdf/Apresentacao_Final.pdf). O script `tools/build_presentation.py` regenera o PDF a partir da apresentação anterior e das capturas preservadas. Os materiais PDF de entrada estão em `docs/referencias/`. Coloque vídeos e capturas adicionais nas pastas `evidencias/simulacao/` e `evidencias/acepic/`.
+Consulte a [proposta E1 atualizada](docs/E1_Proposta_Atualizada.md). A apresentação anterior está preservada em `docs/referencias/` para servir de base à próxima versão. O vídeo da simulação está em `evidencias/simulacao/`; coloque vídeos e capturas da ACEPIC em `evidencias/acepic/`.
