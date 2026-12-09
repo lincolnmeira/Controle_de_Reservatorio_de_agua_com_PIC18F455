@@ -1,36 +1,33 @@
 # Controle de reservatório de água com PIC18F4550
 
-Projeto final da disciplina GCET1029 - Sistemas Microcontrolados (UFRB). O protótipo usa um potenciômetro para simular o nível, um relé como comando da bomba e LEDs, buzzer e serial para informar o estado.
+Projeto final de Sistemas Microcontrolados (UFRB): protótipo didático de monitoramento de nível e acionamento de bomba, com PIC18F4550. O potenciômetro simula o sensor de nível; LEDs, buzzer, relé e comunicação serial representam as saídas do sistema.
 
-## Estrutura
+## Documentos e demonstrações
+
+- [Proposta E1 atualizada](docs/finais/proposta_e1_final.md) — proposta e diferenças entre o planejado e o firmware implementado.
+- [Relatório técnico final](docs/finais/relatorio_tecnico_final.pdf)
+- [Apresentação final](docs/finais/apresentacao_final.pdf)
+- [Vídeo da simulação no PICSimLab](evidencias/simulacao/video_simulacao.mp4)
+- `evidencias/acepic/` — diretório para vídeo e fotos da execução na placa ACEPIC, quando adicionados.
+- `docs/referencias/` — enunciado e documentos originais usados como referência.
+
+## Firmware
+
+- [Fonte principal](firmware/multiplataforma/reservatorio.X/main.c) — firmware MPLAB X/XC8 com seleção de placa por configuração.
+- [HEX disponíveis](firmware/multiplataforma/reservatorio.X/hex_validados/) — arquivos para simulação e perfis de placa; confirme o perfil e a versão de origem antes de gravar.
+- `firmware/v1/` e `firmware/v2/` — versões anteriores preservadas para consulta.
+- `firmware/multiplataforma/historico/` — fontes e artefatos históricos, incluindo um teste a 20 MHz.
+
+O clock confirmado para a ACEPIC é **8 MHz**. A versão a 20 MHz foi apenas um teste. O código-fonte atual deve ser considerado a referência; os HEX/artefatos recebidos não foram recompilados após a confirmação do clock, portanto sua correspondência com o fonte atual não está garantida.
+
+## Organização
 
 ```text
 docs/
-  E1_Proposta_Atualizada.md       proposta revista após simulação e placa
-  referencias/                   PDFs de entrada e versão anterior da apresentação
-firmware/
-  v1/ e v2/                       fontes/HEX anteriores, preservados
-  multiplataforma/
-    reservatorio.X/               projeto MPLAB X, fonte e HEX recebidos
-    historico/                    fonte de teste a 20 MHz e build/dist anteriores
+  finais/       proposta E1, relatório técnico e apresentação final
+  referencias/  enunciado e documentos de referência
 evidencias/
-  simulacao/                      vídeo do PICSimLab
-  acepic/                         reservar para vídeo/capturas da placa
+  simulacao/    vídeo do PICSimLab
+  acepic/       registros da placa ACEPIC
+firmware/      fonte atual, HEX e versões anteriores
 ```
-
-## Firmware atual
-
-O fonte principal está em [main.c](firmware/multiplataforma/reservatorio.X/main.c). Ele seleciona o mapeamento da PICGenios ou da ACEPIC por `BOARD_ACEPIC`. A frequência real da ACEPIC é 8 MHz; a edição para 20 MHz foi apenas teste e foi preservada em `firmware/multiplataforma/historico/main_20MHz_teste.c`.
-
-O perfil ACEPIC usa relé em RA3, RS do LCD em RE0 e deixa o LCD desativado (`USE_LCD=0`), com estado enviado pela serial. O perfil PICGenios usa o relé em RC0 e RS do LCD em RE2. Os arquivos HEX recebidos estão em `firmware/multiplataforma/reservatorio.X/hex_validados/`.
-
-## Estado dos testes
-
-- **PICSimLab:** a apresentação registra como aprovados os testes de limiar da bomba, alarmes, falha, S3 e troca de modo; as capturas mostram o LCD em 34% e 99%.
-- **ACEPIC PRO V3:** há registro de execução e telemetria serial pelo FT232/AN1310ui. O LCD físico acende o backlight, mas não mostra caracteres. O material também registra texto serial truncado e não demonstra o uso de S2/S3 na placa.
-- **Clock e HEX:** o `main.c` foi corrigido para 8 MHz conforme a informação confirmada. Os HEX e artefatos de build recebidos não foram recompilados após essa correção. `reservatorio_acepic.hex` e `teste_bancada.hex` são binariamente idênticos; confirme a origem de cada HEX e gere builds reproduzíveis antes de nova gravação.
-- **Relatório:** os resultados de medição e comparação entre simulação e placa devem entrar no relatório técnico final.
-
-## Documentos e evidências
-
-Consulte a [proposta E1 atualizada](docs/E1_Proposta_Atualizada.md). A apresentação anterior está preservada em `docs/referencias/` para servir de base à próxima versão. O vídeo da simulação está em `evidencias/simulacao/`; coloque vídeos e capturas da ACEPIC em `evidencias/acepic/`.
